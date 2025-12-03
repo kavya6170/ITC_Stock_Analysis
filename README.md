@@ -48,13 +48,11 @@ text
 ## Author
 **Kavya Chougule**  
 PG-DBDA Student @ CDAC Kharghar  
-[LinkedIn](https://linkedin.com/in/kavya6170) | [GitHub](https://github.com/kavya6170)
+[LinkedIn](https://www.linkedin.com/in/kavya-chougule-0aa09124a) | [GitHub](https://github.com/kavya6170)
 
 ## License
 MIT License - feel free to use and contribute!
-Additional Files to Add
-Create these files in VS Code and commit:
-
+Updated Files to Create
 requirements.txt
 
 text
